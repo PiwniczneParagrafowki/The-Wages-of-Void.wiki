@@ -1,1 +1,1 @@
-Welcome to the The-Wages-of-Void wiki!
+Witamy w projekcie The Wages of Void
